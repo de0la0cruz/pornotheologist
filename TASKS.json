@@ -41,7 +41,152 @@
     {
       "id": "oss-02",
       "title": "Add a runnable reference implementation",
-      "status": "open"
+      "status": "done",
+      "note": "runner/run.py + discern.py + ledger/cosmos_ledger.py"
+    },
+    {
+      "id": "gm-066",
+      "title": "GM-066 Pornotheology-is-dead: French MP3 + animated George Condo sketch video",
+      "status": "in_progress"
+    },
+    {
+      "id": "growth",
+      "title": "Daily @pornotheologist growth & audience brief",
+      "status": "routine"
+    },
+    {
+      "id": "cross-platform",
+      "title": "Cross-platform staging & native sign-in handoffs",
+      "status": "waiting_owner"
+    },
+    {
+      "id": "ledger",
+      "title": "4-host parity & double-ledger bridge",
+      "status": "in_progress"
+    }
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-03T16:15:00-05:00",
+  "master_tasks": [
+    {
+      "id": "GM-01",
+      "group": "gm-066",
+      "status": "done",
+      "title": "French script"
+    },
+    {
+      "id": "GM-02",
+      "group": "gm-066",
+      "status": "in_progress",
+      "title": "French narration MP3 (~7 min)"
+    },
+    {
+      "id": "GM-03",
+      "group": "gm-066",
+      "status": "in_progress",
+      "title": "Animated George Condo sketch video, full narration length"
+    },
+    {
+      "id": "GM-04",
+      "group": "gm-066",
+      "status": "in_progress",
+      "title": "Per-platform captions + podcast metadata"
+    },
+    {
+      "id": "GM-05",
+      "group": "gm-066",
+      "status": "waiting_owner",
+      "title": "Owner review + explicit publish OK per platform"
+    },
+    {
+      "id": "GM-06",
+      "group": "gm-066",
+      "status": "queued",
+      "title": "Publish to YouTube Podcasts, Spotify, Apple after OK"
+    },
+    {
+      "id": "GR-01",
+      "group": "growth",
+      "status": "routine",
+      "title": "Weekday ~9:00 AM ET growth & audience brief"
+    },
+    {
+      "id": "GR-02",
+      "group": "growth",
+      "status": "queued",
+      "title": "First baseline snapshot (private)"
+    },
+    {
+      "id": "GR-03",
+      "group": "growth",
+      "status": "waiting_owner",
+      "title": "Confirm weekends / hour"
+    },
+    {
+      "id": "XP-01",
+      "group": "cross-platform",
+      "status": "in_progress",
+      "title": "Per-platform staging templates"
+    },
+    {
+      "id": "XP-02",
+      "group": "cross-platform",
+      "status": "waiting_owner",
+      "title": "Native sign-ins (owner, 1:1 chat)"
+    },
+    {
+      "id": "XP-03",
+      "group": "cross-platform",
+      "status": "deprioritized",
+      "title": "Truth Social"
+    },
+    {
+      "id": "AP-01",
+      "group": "app",
+      "status": "done",
+      "title": "Knowledge tree docs"
+    },
+    {
+      "id": "AP-02",
+      "group": "app",
+      "status": "done",
+      "title": "discern.py discerner agent"
+    },
+    {
+      "id": "AP-03",
+      "group": "app",
+      "status": "done",
+      "title": "run.exe launcher + runner/run.py"
+    },
+    {
+      "id": "AP-04",
+      "group": "app",
+      "status": "queued",
+      "title": "Push to origin main"
+    },
+    {
+      "id": "LG-01",
+      "group": "ledger",
+      "status": "done",
+      "title": "pornotheologist-ledger-1 genesis + blocks, VALID"
+    },
+    {
+      "id": "LG-02",
+      "group": "ledger",
+      "status": "done",
+      "title": "RHIZOME_BRIDGE.json"
+    },
+    {
+      "id": "LG-03",
+      "group": "ledger",
+      "status": "in_progress",
+      "title": "Hub pointer files (GbotAR0 commits)"
+    },
+    {
+      "id": "LG-04",
+      "group": "ledger",
+      "status": "queued",
+      "title": "Mirror to Studio, Mini, Air + verify"
     }
   ]
 }
