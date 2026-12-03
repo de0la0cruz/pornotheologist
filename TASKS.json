@@ -1,0 +1,47 @@
+{
+  "schema": "biolama.tasks/v1",
+  "app": "pornotheologist",
+  "title": "Pornotheologist",
+  "tagline": "A social-media reading, tracking and long-form drafting framework that never publishes without the owner's explicit OK.",
+  "ollama": "http://127.0.0.1:11434",
+  "license": "MIT",
+  "steps": [
+    {
+      "id": "step-01",
+      "title": "Read",
+      "detail": "Pull public posts and mentions for the configured account."
+    },
+    {
+      "id": "step-02",
+      "title": "Track",
+      "detail": "Log threads worth a response in the tracking ledger."
+    },
+    {
+      "id": "step-03",
+      "title": "Draft long-form",
+      "detail": "Write a standalone post, then overflow into a thread if needed."
+    },
+    {
+      "id": "step-04",
+      "title": "Hand off",
+      "detail": "Give the owner an intent link; never post or reply directly."
+    },
+    {
+      "id": "step-05",
+      "title": "Record",
+      "detail": "Append the outcome after the owner acts."
+    }
+  ],
+  "open_tasks": [
+    {
+      "id": "oss-01",
+      "title": "Gather first peer-review feedback via Issues",
+      "status": "open"
+    },
+    {
+      "id": "oss-02",
+      "title": "Add a runnable reference implementation",
+      "status": "open"
+    }
+  ]
+}
