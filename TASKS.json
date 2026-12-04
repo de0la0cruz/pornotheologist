@@ -63,10 +63,15 @@
       "id": "ledger",
       "title": "4-host parity & double-ledger bridge",
       "status": "in_progress"
+    },
+    {
+      "id": "voice",
+      "title": "ElevenLabs Creator voice pipeline (via Chrome) for all video/podcast voices",
+      "status": "in_progress"
     }
   ],
   "version": "1.0.0",
-  "updated": "2026-12-03T16:15:00-05:00",
+  "updated": "2026-12-03T19:55:00-05:00",
   "master_tasks": [
     {
       "id": "GM-01",
@@ -187,6 +192,30 @@
       "group": "ledger",
       "status": "queued",
       "title": "Mirror to Studio, Mini, Air + verify"
+    },
+    {
+      "id": "VO-01",
+      "group": "voice",
+      "status": "done",
+      "title": "Standing rule: ElevenLabs Creator via Chrome for all voices (SOP-09)"
+    },
+    {
+      "id": "VO-02",
+      "group": "voice",
+      "status": "waiting_owner",
+      "title": "Owner ElevenLabs/Chrome sign-in (1:1 chat only)"
+    },
+    {
+      "id": "VO-03",
+      "group": "voice",
+      "status": "queued",
+      "title": "Re-voice GM-066 v2 dialogue in ElevenLabs; rebuild MP3 + video audio"
+    },
+    {
+      "id": "VO-04",
+      "group": "voice",
+      "status": "in_progress",
+      "title": "Integrate rule across all apps/hosts"
     }
   ]
 }

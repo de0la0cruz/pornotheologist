@@ -41,3 +41,19 @@ tip (second ledger side). Verify with `python3 ledger/cosmos_ledger.py verify` â
 ## SOP-08 Discernment
 After every message/activity/response run `python3 discern.py "<text>"`; apply the listed write-forward
 updates (max 8 files per input; ask the owner if more).
+
+## SOP-09 Voice generation (ElevenLabs Creator via Chrome) â€” standing rule, 2026-12-03
+Applies to every video, podcast and audio deliverable from now on.
+1. **Engine:** all voices (female and/or male, French or English as specified per item) are generated with the
+   owner's **ElevenLabs AI "Creator" tier** subscription, operated **through Chrome**. Other TTS engines are
+   no longer the default; use one only if the owner explicitly asks.
+2. **Per item:** record the script, language, voice roles (e.g. female/male) and chosen ElevenLabs voice names in
+   the staging notes (public-safe metadata only); generate each line/segment in ElevenLabs, export, and assemble
+   the MP3 and the video soundtrack at the required length.
+3. **Sign-in:** the owner's ElevenLabs/Chrome sign-in happens only in the owner's own 1:1 chat, never in a group
+   room. No credentials, account emails, API keys or cookies are stored in this repo.
+4. **Credits:** the Creator plan has a monthly character quota; check remaining credits before long dialogues and
+   tell the owner if a script would exceed them. Do not invent quota numbers.
+5. **Disclosure:** keep the synthetic-voice disclosure on platforms that ask for it (e.g. YouTube).
+6. **Gate unchanged:** the owner reviews the MP3/video first; publishing still needs explicit OK per platform.
+7. Media files stay outside git (`.gitignore`); log the action as a block (SOP-07).

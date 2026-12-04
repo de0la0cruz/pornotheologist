@@ -49,6 +49,11 @@ Delivered to the owner's 1:1 chat. Numbers only from real reads; snapshot-to-sna
 Canonical: Mac Studio + Linux box. Mirrors: Mac Mini, MacBook Air. Edit canonical, mirror forward, verify
 `SHA256SUMS` on each host. Unreachable hosts are reported as pending, never as synced.
 
-## 7. Laws
+## 7. Voice rule (standing, 2026-12-03)
+All voices for every audio, video and podcast deliverable (female and/or male, French or English as specified)
+are generated with the owner's **ElevenLabs AI "Creator" subscription through Chrome**. This sits inside step 4
+(Stage) of the loop; sign-in happens only in the owner's 1:1 chat. See `SOP.md` SOP-09. No credentials stored.
+
+## 8. Laws
 Zero deletions · no force-push · no visibility changes · zero secrets/PII · never claim LIVE/GREEN without
 read-back evidence · never invent metrics · never publish without explicit OK.

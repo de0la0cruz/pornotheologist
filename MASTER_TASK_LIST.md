@@ -42,3 +42,11 @@ Status keys: `done` · `in_progress` · `blocked` · `waiting_owner` · `queued`
 | LG-02 | `RHIZOME_BRIDGE.json` → GbotAR0, Chaucer, AGNG2 (public pointers only) | done |
 | LG-03 | Hub pointer files in `GbotAR0/apps/pornotheologist/` (GbotAR0 commits) | in_progress |
 | LG-04 | Mirror to Studio, Mini, Air; `sha256sum -c SHA256SUMS` on each | queued |
+
+## F. ElevenLabs Creator voice pipeline (`voice`)
+| ID | Task | Status |
+|---|---|---|
+| VO-01 | Standing rule: all video/podcast voices (F/M, FR/EN) via ElevenLabs "Creator" through Chrome (SOP-09) | done |
+| VO-02 | Owner's ElevenLabs/Chrome sign-in — owner, in 1:1 chat only | waiting_owner |
+| VO-03 | Re-voice `GM-066` v2 dialogue (female + male French voices) in ElevenLabs, rebuild MP3 + video audio | queued |
+| VO-04 | Integrate rule across all apps/hosts (SOP, MO, master list, memory, git tree) | in_progress |
