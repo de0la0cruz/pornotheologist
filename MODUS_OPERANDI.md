@@ -59,6 +59,52 @@ Zero deletions · no force-push · no visibility changes · zero secrets/PII · 
 read-back evidence · never invent metrics · never publish without explicit OK.
 
 
+## 9. Rhizome control-room structure (2026-12-03)
+The owner's control room is a Cloudflare Workers Free project (SQLite Durable Objects
+plus the Agents SDK) that lives inside the existing `Edgar's AI Applications/` tree on
+every host. The project folder is `edgardaiappswebsite/` (or `edgar-ai-apps/`); one tree
+only, never a second parallel copy. The public domain is locked to whichever name the
+owner actually purchases (preferably `edgaraiapps.com`); domain purchase and Cloudflare
+Access remain pending on the owner and do not block documentation here.
+
+Three Durable Object agents:
+- `HostStatusAgent` — named instances `studio`, `mini`, `air`, and `box`.
+- `AppRegistryAgent` — one main instance plus optional group facets:
+  `group/01-core-hubs`, `group/gbotar0-apps`, `group/chaucer-apps`,
+  `group/02-independent-bot-apps`, and `group/03-extraneous`.
+- The existing control-room agent.
+
+The hub's `build-registry.py` walks the real folders on Studio and emits
+`src/registry.json`, which is the single source of truth on every deploy and every
+`/api/registry` call. This app does not hand-author a registry file. On the hub's
+next registry build, `pornotheologist` is expected to appear as slug `pornotheologist`
+in group `group/02-independent-bot-apps`, with public metadata only. The public
+registry never contains paths, content, or secrets; AGNG2 entries stay name plus a
+pointer-only flag.
+
+Routes (hub control room, not this repo):
+- Dynamic `/app/{slug}` pages generated from the registry. `/app/pornotheologist`
+  shows this app's status, ledger height, and `run.exe` commands.
+- `/topology` (also `/rhizome`) is a live graph of hosts, then groups, then apps,
+  projected from the same WebSocket stream with no new storage.
+- `/api/registry` and `/health` are public read-only.
+
+Each host sends a heartbeat every 5 minutes through its `HostStatusAgent` instance
+(a launchd plist on the Macs; a systemd unit on the box) and keeps
+`state/LAST_EDGE.json` with the last successful heartbeat so it can resume after
+sleep without double-claiming jobs. Writes require the `x-edgar-key` header
+(no key material is stored here). Cloudflare Access (Zero Trust) in front of `/`
+and `/topology` is a recommended next step once the domain is attached; it is
+pending on the owner and does not block earlier work. The v1 UI is inline HTML
+plus a WebSocket in `src/index.ts` and can later move to Cloudflare Pages without
+rewriting the Durable Object layer.
+
+Deploy order: tooling → domain → deploy → secret → heartbeats → verify.
+This lane still never posts, replies, messages or uploads without the owner's
+explicit OK (step 5). Do not describe the control room, a host card, or this app
+as GREEN or LIVE.
+
+
 ## WRITE_FORWARD — ElevenLabs narration v1.0.0 (2026-12-03)
 
 All new video/podcast narration follows [the versioned Chrome playbook](docs/NARRATION_POLICY.v1.md).

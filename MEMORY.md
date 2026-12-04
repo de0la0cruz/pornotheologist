@@ -22,6 +22,17 @@ podcasts on YouTube Podcasts, Spotify and Apple Podcasts (owner's native account
   English as specified) are generated with the owner's ElevenLabs AI "Creator" subscription through Chrome.
   Sign-in only in the owner's 1:1 chat; no credentials or account details are stored here. See SOP-09.
 
+- **2026-12-03 rhizome control-room structure:** this app takes part in the owner's
+  Cloudflare Workers Free control room (SQLite Durable Objects + Agents SDK) inside
+  `Edgar's AI Applications/` (`edgardaiappswebsite/` or `edgar-ai-apps/`, one tree).
+  On the hub's next `build-registry.py` run (Studio folders → `src/registry.json`; not
+  hand-authored here) it is expected as slug `pornotheologist` in
+  `group/02-independent-bot-apps`, with public metadata only. `/app/pornotheologist` shows
+  status, ledger height and `run.exe` commands; heartbeats go through the host's
+  `HostStatusAgent` (5 min; `state/LAST_EDGE.json`). Domain (preferably `edgaraiapps.com`)
+  and Cloudflare Access on `/` and `/topology` are pending on the owner. Publish gate
+  unchanged: explicit owner OK. Never claim GREEN or LIVE. See SOP-10 and MO §9.
+
 ## Series
 - **The Vaginal Folds of Relativity** — ongoing series; its process continues unchanged.
 - **GM-066 `Pornotheology-is-dead`** (v2: two-voice French Platonic dialogue between ex-lovers; to be re-voiced via ElevenLabs Creator) — standalone within that series: French podcast MP3 (~6:69 ≈ 7:09) and a

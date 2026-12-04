@@ -51,6 +51,21 @@ Status keys: `done` · `in_progress` · `blocked` · `waiting_owner` · `queued`
 | VO-03 | Re-voice `GM-066` v2 dialogue (female + male French voices) in ElevenLabs, rebuild MP3 + video audio | queued |
 | VO-04 | Integrate rule across all apps/hosts (SOP, MO, master list, memory, git tree) | in_progress |
 
+## G. Rhizome control-room structure (`rhizome`)
+This work follows the comprehensive `.md` list of the rhizome structure of all ~180
+apps, which is GbotAR0's hub deliverable. Next commands after that list: adopt the
+structure here (this section), then wait for the hub's `build-registry.py` to emit
+the `pornotheologist` entry from the real Studio folders (do not hand-author
+`registry.json` in this repo).
+
+| ID | Task | Status |
+|---|---|---|
+| RZ-01 | Adopt the 2026-12-03 rhizome control-room modus operandi (MO §9, SOP-10, MEMORY) | done |
+| RZ-02 | Hub `build-registry.py` emits slug `pornotheologist` in `group/02-independent-bot-apps` (public metadata only; not hand-authored here) | queued |
+| RZ-03 | Host heartbeat every 5 min through `HostStatusAgent` + `state/LAST_EDGE.json` | queued |
+| RZ-04 | `/app/pornotheologist` (status, ledger height, `run.exe` commands) and `/topology` (`/rhizome`) projection | queued |
+| RZ-05 | Cloudflare Access (Zero Trust) on `/` and `/topology` after the owner attaches the domain (preferably `edgaraiapps.com`; pending on the owner) | waiting_owner |
+
 
 ## WRITE_FORWARD — ElevenLabs narration v1.0.0 (2026-12-03)
 

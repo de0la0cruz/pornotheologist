@@ -58,6 +58,39 @@ Applies to every video, podcast and audio deliverable from now on.
 6. **Gate unchanged:** the owner reviews the MP3/video first; publishing still needs explicit OK per platform.
 7. Media files stay outside git (`.gitignore`); log the action as a block (SOP-07).
 
+## SOP-10 Rhizome control-room participation (2026-12-03)
+How this standalone app takes part in the owner's Cloudflare Workers Free control room
+(SQLite Durable Objects + Agents SDK) inside `Edgar's AI Applications/` on every host.
+Project folder: `edgardaiappswebsite/` (or `edgar-ai-apps/`); a single tree, no parallel
+copy. Domain locked to the name the owner actually purchases (preferably `edgaraiapps.com`);
+domain and Cloudflare Access are pending on the owner.
+
+1. **Registry (hub-generated, not hand-authored here):** the hub's `build-registry.py`
+   walks the real folders on Studio and emits `src/registry.json`, the single source of
+   truth on every deploy and every `/api/registry` call. This repo does not add or edit
+   `registry.json` or `build-registry.py`. On the hub's next build, this app is expected
+   to appear as slug `pornotheologist` in group `group/02-independent-bot-apps`, with
+   public metadata only (no paths, content, or secrets). AGNG2 entries in that registry
+   remain name plus a pointer-only flag.
+2. **`/app/pornotheologist`:** the control-room page generated from the registry shows
+   this app's status, `pornotheologist-ledger-1` height, and `run.exe` commands.
+3. **`/topology` (also `/rhizome`):** a live graph of hosts → groups → apps, projected
+   from the same WebSocket stream that feeds the control room; no new storage. Public
+   read-only routes: `/api/registry` and `/health`.
+4. **Heartbeats:** this app's presence is reported through the host's `HostStatusAgent`
+   instance (`studio` / `mini` / `air` / `box`) every 5 minutes (launchd on the Macs,
+   systemd on the box). Each host keeps `state/LAST_EDGE.json` with the last successful
+   heartbeat so it can resume after sleep without double-claiming jobs.
+5. **Writes and Access:** control-room writes require the `x-edgar-key` header (no key
+   material is stored in this repo). Cloudflare Access (Zero Trust) in front of `/` and
+   `/topology` is a next step after the domain is attached; it is pending on the owner
+   and does not block earlier steps. v1 UI is inline HTML plus a WebSocket in
+   `src/index.ts` (may move to Cloudflare Pages later without rewriting Durable Objects).
+6. **Deploy order** (hub): tooling → domain → deploy → secret → heartbeats → verify.
+7. **Unchanged gates:** nothing in this app posts publicly; publishing still needs the
+   owner's explicit OK per item (SOP-02 / SOP-03). Never claim GREEN or LIVE. Log the
+   documentation action as a block (SOP-07).
+
 
 ## WRITE_FORWARD — ElevenLabs narration v1.0.0 (2026-12-03)
 
