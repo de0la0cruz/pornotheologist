@@ -24,3 +24,8 @@ French lines.
 - The French epigraph is attributed to Deleuze and Guattari but is **not a verified quotation** (it contains a
   non-word, "ouléaire"). Replace it with a checked citation or mark it as a paraphrase (SOUL rule 2: never invent).
 - Shorter than requested; an expanded second pass can be generated on request.
+
+## Update 2 (2026-12-05 22:06 America/Detroit)
+
+- Unchanged: the draft is still staged, unpublished, awaiting the owner's OK; the epigraph is still unverified.
+- Companion piece (item 7), "God Is a Complex — No Comment", has its own branch: `claude/god-is-a-complex-questions-69`.
